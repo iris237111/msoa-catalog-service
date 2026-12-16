@@ -1,0 +1,13 @@
+{
+  "name": "msoa-catalog-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node backend/services/catalog/index.mjs",
+    "start:env": "node --env-file=.env backend/services/catalog/index.mjs"
+  }
+}
